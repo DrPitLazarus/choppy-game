@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://d1i1wbk58b4gq"]
+
+[ext_resource type="Script" uid="uid://t2snxjgcbn2j" path="res://gatling_gun.gd" id="1_a0dr7"]
+
+[node name="GatlingGun" type="Marker2D"]
+
+[node name="GatlingGun" type="CharacterBody2D" parent="." node_paths=PackedStringArray("gatling_muzzle")]
+motion_mode = 1
+script = ExtResource("1_a0dr7")
+gatling_muzzle = NodePath("../GatlingMuzzle")
+
+[node name="GatlingMuzzle" type="Marker2D" parent="."]
+
+[node name="CooldownPerShot" type="Timer" parent="."]
+one_shot = true
